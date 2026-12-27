@@ -7,16 +7,16 @@
 
 rustPlatform.buildRustPackage (finalAttrs: {
   pname = "chainsaw";
-  version = "2.18.1";
+  version = "2.18.3";
 
   src = fetchFromGitHub {
     owner = "WithSecureOpenSource";
     repo = "chainsaw";
     tag = "v${finalAttrs.version}";
-    hash = "sha256-1ksDBfSDhq79oTqynMuFlxXrDoy6+yjbGjRfA9evOSc=";
+    hash = "sha256-lVYbmrqoyYOzDlihN/hJLRSyjE4aNMpm8aFPu+SYi9U=";
   };
 
-  cargoHash = "sha256-LPIsC7NhpZbZ1KcYj+4D1tQah+daLah5p0qrAtpECUM=";
+  cargoHash = "sha256-iFz++LRdURXNbUzfpn1MOeB9qkU5tMI1JmQ0hAYry+w=";
 
   ldflags = [ "-s" ];
 
