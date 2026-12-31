@@ -16,14 +16,14 @@
 
 buildPythonPackage (finalAttrs: {
   pname = "http-message-signatures";
-  version = "3.1.0";
+  version = "3.1.1";
   pyproject = true;
 
   src = fetchFromGitHub {
     owner = "pyauth";
     repo = "http-message-signatures";
     tag = "v${finalAttrs.version}";
-    hash = "sha256-aJzMrhOnyL8pzY2+wjk3UCIb/5qWijUeb6rbrCh4gQo=";
+    hash = "sha256-VR19OykIXvz+fF7J9pUlNEmWRDNZAE+RfSe9EwQeN3g=";
   };
 
   build-system = [
