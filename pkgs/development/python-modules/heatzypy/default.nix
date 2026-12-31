@@ -9,14 +9,14 @@
 
 buildPythonPackage (finalAttrs: {
   pname = "heatzypy";
-  version = "2.6.2";
+  version = "2.7.1";
   pyproject = true;
 
   src = fetchFromGitHub {
     owner = "Cyr-ius";
     repo = "heatzypy";
     tag = finalAttrs.version;
-    hash = "sha256-sYBSLrPTkxvJRZY3wsp6QWHA2HDeiufyIvBVN7XjNPs=";
+    hash = "sha256-VlMGXNWfIQAXzopI4DCZYEPW3dNRaaohlN47tjIKIJI=";
   };
 
   build-system = [
